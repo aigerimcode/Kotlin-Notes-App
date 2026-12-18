@@ -19,16 +19,22 @@ A simple Android notes application built with **Kotlin** and **SQLite**. This ap
 - **IDE:** Android Studio / IntelliJ IDEA
 
 ## 📸 Screenshots
-
-### 🏠 Home Screen
-<img src="screenshots/blank-screen.png" width="250" alt="Home Screen"/>
-
-### Create Note
-<img src="screenshots/create-note.png" width="250" alt="Create Note"/>
-
-### My Notes 
-<img src="screenshots/home-screen.png" width="250" alt="My Notes"/>
-
+<table>
+  <tr>
+    <td align="center">
+      <strong>🏠 Home Screen</strong><br/>
+      <img src="screenshots/blank-screen.png" width="250"/>
+    </td>
+    <td align="center">
+      <strong>📝 Create Note</strong><br/>
+      <img src="screenshots/create-note.png" width="250"/>
+    </td>
+    <td align="center">
+      <strong>📒 My Notes</strong><br/>
+      <img src="screenshots/home-screen.png" width="250"/>
+    </td>
+  </tr>
+</table>
 
 ### Prerequisites
 
